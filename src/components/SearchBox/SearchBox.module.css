@@ -1,0 +1,22 @@
+.searchCard {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	margin-bottom: 20px;
+	width: 400px;
+	align-self: self-start;
+}
+
+@media (max-width: 768px) {
+	.searchCard {
+		width: 100%;
+	}
+}
+
+.searchInput {
+	width: 100%;
+	padding: 10px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	font-size: 16px;
+}
